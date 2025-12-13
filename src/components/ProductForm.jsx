@@ -40,4 +40,3 @@ export default function ProductForm({
   )
 }
 
-//Product fomra a de recibir dos acciones que se pueden dictar desde afuera

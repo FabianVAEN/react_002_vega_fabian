@@ -11,9 +11,6 @@ function HelloWorldTailwind(){
                 <p className="text-gray-500 mt-6">
                     Este es un componente simple usando Tailwind CSS
                 </p>
-                {/* <button className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-800">
-                    Click Aqui
-                </button> */}
                 <Button
                     type="primary"
                     text="Click me!"
