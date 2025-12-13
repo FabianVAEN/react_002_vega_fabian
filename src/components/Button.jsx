@@ -3,7 +3,8 @@ function Button(
         type,
         text,
         onClick,
-        disabled
+        disabled,
+        buttonType="button"
     }
 ){
     return (
@@ -11,8 +12,10 @@ function Button(
             onClick={onClick} 
             disabled={disabled}     
             className={`${baseClasses} ${typeClasses[type]}`}
+            type={buttonType}
         >
             {text}
+            
         </button>
     )
 }

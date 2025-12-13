@@ -27,7 +27,7 @@ function HelloWorldTailwind(){
                 <Button
                     type="danger"
                     text="Peligro!!"
-                    onClick={() => alert("You clicked a secondaty button!")}
+                    onClick={() => console.log("Soy un botón rojo")}
                 />
                 <Button
                     type="success"
